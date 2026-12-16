@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stillroom is a collection of thoughtfully chosen objects for everyday living.">
+  <meta name="theme-color" content="#f9f7f0">
+  <title>Stillroom — Objects for a slower home</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 8.6c0 4-8.8 9.7-8.8 9.7S3.2 12.6 3.2 8.6a4.4 4.4 0 0 1 8.8-.9 4.4 4.4 0 0 1 8.8.9Z"/></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5.5 8h13l1.5 12H4L5.5 8Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-box" viewBox="0 0 24 24"><path d="m3 7 9-4 9 4v10l-9 4-9-4V7Zm0 0 9 4 9-4m-9 4v10M7.5 5l9 4"/></symbol>
+    <symbol id="icon-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 5 8.5 5 14a5 5 0 0 0 5 5C15.5 19 20 15 20 4Zm-16 16 9-9"/></symbol>
+    <symbol id="icon-return" viewBox="0 0 24 24"><path d="M5 11a7 7 0 1 1 1 6M5 5v6h6"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  </svg>
+  <div class="announcement">Complimentary shipping on orders over $100 <span aria-hidden="true">✦</span></div>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="Stillroom home">stillroom<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#shop" data-shop>Shop</a>
+        <a href="#shop" data-new>New arrivals</a>
+        <a href="#story">Our story</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-search aria-label="Search products"><svg class="icon"><use href="#icon-search"/></svg></button>
+        <button class="icon-button" type="button" data-saved aria-label="Saved products" aria-pressed="false"><svg class="icon"><use href="#icon-heart"/></svg></button>
+        <button class="icon-button bag-button" type="button" data-cart aria-label="Open bag, 0 items"><svg class="icon"><use href="#icon-bag"/></svg><span id="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> The slow living edit</p>
+        <h1 id="hero-title">Make room<br>for <em>slow.</em></h1>
+        <p class="hero-description">Considered objects for a quieter kind of living. Simple materials, soft textures, and pieces worth keeping.</p>
+        <a class="button primary" href="#shop" data-shop>Shop the collection <svg class="icon"><use href="#icon-arrow"/></svg></a>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/living-room.jpg" alt="Olive sofa and walnut coffee table in a sunlit living room" fetchpriority="high" width="1536" height="1024">
+        <figcaption><span aria-hidden="true">✦</span> The Stillroom Collection</figcaption>
+      </figure>
+    </section>
+    <section class="benefits wrap" aria-label="Shopping with Stillroom">
+      <div><svg class="icon"><use href="#icon-box"/></svg> Free shipping over $100</div>
+      <div><svg class="icon"><use href="#icon-leaf"/></svg> Small-batch objects</div>
+      <div><svg class="icon"><use href="#icon-return"/></svg> Easy 30-day returns</div>
+    </section>
+    <section class="catalog wrap" id="shop" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <div>
+          <p class="eyebrow"><span></span> The collection</p>
+          <h2 id="catalog-title">Everyday essentials</h2>
+        </div>
+        <p>Good things for the spaces you live in.</p>
+      </div>
+      <div class="catalog-tools">
+        <div class="filters" aria-label="Product categories">
+          <button type="button" data-category="" aria-pressed="true">All objects</button>
+          <button type="button" data-category="Ceramics" aria-pressed="false">Ceramics</button>
+          <button type="button" data-category="Textiles" aria-pressed="false">Textiles</button>
+          <button type="button" data-category="Decor" aria-pressed="false">Decor</button>
+          <button type="button" data-category="Lighting" aria-pressed="false">Lighting</button>
+        </div>
+        <label class="sort-label">Sort by
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="new">New arrivals</option>
+            <option value="price-asc">Price, low to high</option>
+            <option value="price-desc">Price, high to low</option>
+          </select>
+        </label>
+      </div>
+      <form class="search-form" id="search-form" role="search" hidden>
+        <label for="product-search">Search products</label>
+        <input id="product-search" type="search" placeholder="Try ceramics or lamp" maxlength="100">
+        <button type="button" data-clear-search>Clear</button>
+      </form>
+      <p id="catalog-state" class="catalog-state" role="status" hidden></p>
+      <div class="product-grid" id="products" aria-label="Products"></div>
+    </section>
+    <section class="story wrap" id="story">
+      <p class="eyebrow"><span></span> Our story</p>
+      <h2>A home, in its own time.</h2>
+      <p>Stillroom is a small collection of useful, beautiful things. We look for pieces that feel good in your hands and settle naturally into your daily routines.</p>
+      <a href="#shop" class="text-link" data-shop>Explore the collection <svg class="icon"><use href="#icon-arrow"/></svg></a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a href="#top" class="wordmark" aria-label="Stillroom home">stillroom<span>.</span></a>
+      <p>Objects for a slower home.</p>
+      <a href="#shop" data-shop>Shop the collection</a>
+    </div>
+  </footer>
+  <dialog class="drawer" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="dialog-heading">
+      <h2 id="cart-title">Your bag</h2>
+      <button type="button" class="icon-button" data-close aria-label="Close bag"><svg class="icon"><use href="#icon-close"/></svg></button>
+    </div>
+    <div class="drawer-body" id="cart-body"></div>
+  </dialog>
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="detail-name">
+    <button type="button" class="icon-button detail-close" data-close aria-label="Close product details"><svg class="icon"><use href="#icon-close"/></svg></button>
+    <div id="product-detail"></div>
+  </dialog>
+  <p class="toast" id="toast" role="status" hidden></p>
+  <noscript><p class="no-script">Enable JavaScript to browse the collection and place an order.</p></noscript>
+</body>
+</html>

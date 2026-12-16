@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1, "name": "Dune Mug", "category": "Ceramics", "priceCents": 2800, "stock": 30,
+    "image": "assets/dune-mug.jpg", "alt": "Ivory speckled ceramic mug on travertine",
+    "detail": "Speckled stoneware", "badge": "Bestseller",
+    "description": "A softly rounded stoneware mug with a generous loop handle and a speckled glaze. Made for the first quiet cup of the day."
+  },
+  {
+    "id": 2, "name": "Moss Throw", "category": "Textiles", "priceCents": 6800, "stock": 24,
+    "image": "assets/moss-throw.jpg", "alt": "Moss-green cotton throw draped over a walnut stool",
+    "detail": "Woven cotton", "badge": "",
+    "description": "Textured woven cotton in a grounding shade of moss. A soft layer for the end of the bed or the arm of the sofa."
+  },
+  {
+    "id": 3, "name": "Forma Vase", "category": "Decor", "priceCents": 4200, "stock": 20,
+    "image": "assets/forma-vase.jpg", "alt": "Sculptural terracotta vase on a pale plinth",
+    "detail": "Matte terracotta", "badge": "New",
+    "description": "An asymmetrical terracotta silhouette with a softly matte finish. Display it on its own or with a few dried stems."
+  },
+  {
+    "id": 4, "name": "Halo Lamp", "category": "Lighting", "priceCents": 12400, "stock": 12,
+    "image": "assets/halo-lamp.jpg", "alt": "Opal glass mushroom lamp on a dark wooden base",
+    "detail": "Opal glass and walnut", "badge": "",
+    "description": "A rounded opal shade and walnut base that cast a soft, diffuse glow. Sized for a bedside table or reading corner."
+  }
+]
